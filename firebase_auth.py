@@ -3,9 +3,11 @@ from pathlib import Path
 import requests
 import streamlit as st
 
+from utils import get_key
+
 
 FIREBASE_CONFIG = {
-    "apiKey": "REDACTED",
+    "apiKey": get_key("FIREBASE_API_KEY"),
     "authDomain": "ai-interview-cbf9d.firebaseapp.com",
     "projectId": "ai-interview-cbf9d",
     "storageBucket": "ai-interview-cbf9d.firebasestorage.app",

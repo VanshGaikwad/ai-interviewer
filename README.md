@@ -62,15 +62,19 @@ For local use, add the provider keys to `.env`:
 ```text
 GROQ_API_KEY=your_groq_api_key
 BEY_API_KEY=your_beyond_presence_api_key
+FIREBASE_API_KEY=your_firebase_web_api_key
 ```
 
 Groq is used to generate questions and feedback. Beyond Presence is used for
 the video interviewer. Text mode does not require Beyond Presence. Video
 availability depends on the provider account's remaining minutes and service
-configuration.
+configuration. Firebase uses this key for Google sign-in.
 
 Never commit `.env` or share API keys. For hosted Streamlit deployments, add
-the keys through the app's Streamlit secrets settings instead.
+the keys through the app's Streamlit secrets settings instead. The Firebase
+web API key is sent to the browser for sign-in, so `.env` keeps it out of the
+repository but does not make it private; configure appropriate API
+restrictions and Firebase authorized domains.
 
 ## Project files
 
