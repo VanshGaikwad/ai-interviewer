@@ -1,0 +1,14 @@
+{
+  "command": "dev",
+  "root": "/Users/vanshnagnathgaikwad/Desktop/ai-interview/frontend",
+  "configFile": null,
+  "mode": "development",
+  "pid": 7999,
+  "startTime": "darwin:Thu Dec 17 18:22:16 2026",
+  "urls": {
+    "local": [
+      "http://127.0.0.1:5173/"
+    ],
+    "network": []
+  }
+}

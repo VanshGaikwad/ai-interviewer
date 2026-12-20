@@ -1,0 +1,304 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interview Studio — Practice with Confidence</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#0F172A',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#F1F5F9',
+        'on-primary-container': '#0F172A',
+        'surface': '#FFFFFF',
+        'on-surface': '#0F172A',
+        'on-surface-muted': '#475569',
+        'surface-container-low': '#FFFFFF',
+        'surface-container': '#F8FAFC',
+        'surface-container-high': '#F1F5F9',
+        'ink-surface': '#0F172A',
+        'on-ink-surface': '#FFFFFF',
+        'outline': '#94A3B8',
+        'outline-variant': '#E2E8F0',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'error': '#B91C1C',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '10px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Inter"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.75px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface antialiased">
+
+  <div class="min-h-[1024px] flex flex-col bg-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Navigation Bar -->
+    <header class="border-b border-outline-variant bg-surface px-gutter-lg lg:px-gutter-xl py-gutter-md">
+      <div class="max-w-6xl mx-auto flex items-center justify-between gap-gutter-md">
+        <a href="#" class="flex items-center gap-gutter-sm">
+          <span class="w-8 h-8 bg-ink-surface text-on-ink-surface flex items-center justify-center rounded-sm font-title text-title-md" data-design-text-token="title-md">IS</span>
+          <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Interview Studio</span>
+        </a>
+
+        <div class="flex items-center gap-gutter-lg">
+          <nav aria-label="Primary" class="hidden md:flex items-center gap-gutter-lg">
+            <a href="#how-it-works" class="font-body text-body-md text-on-surface-muted hover:text-on-surface transition-colors duration-state-change ease-state-change" data-design-text-token="body-md">How it works</a>
+            <a href="#privacy" class="font-body text-body-md text-on-surface-muted hover:text-on-surface transition-colors duration-state-change ease-state-change" data-design-text-token="body-md">Privacy</a>
+          </nav>
+
+          <!-- COMPONENT: button-secondary -->
+          <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-sm bg-surface text-on-surface px-gutter-md py-2 border border-outline-variant rounded-sm hover:border-outline hover:bg-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+            <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" class="shrink-0">
+              <path fill="currentColor" d="M21.35 11.1h-9.17v2.73h6.51c-.33 3.81-3.5 5.44-6.5 5.44C8.36 19.27 5 16.25 5 12c0-4.1 3.2-7.27 7.2-7.27c3.09 0 4.9 1.97 4.9 1.97L19 4.72S16.56 2 12.1 2C6.42 2 2.03 6.8 2.03 12c0 5.05 4.13 10 10.22 10c5.35 0 9.25-3.67 9.25-9.09c0-1.15-.15-1.81-.15-1.81"></path>
+            </svg>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Continue with Google</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 max-w-6xl w-full mx-auto px-gutter-lg lg:px-gutter-xl py-section flex flex-col justify-between gap-section">
+
+      <!-- Asymmetric Product-Led Hero -->
+      <section aria-labelledby="homepage-heading" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+
+        <!-- Left Column: Value Proposition & Primary Action -->
+        <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-md">
+            <h1 id="homepage-heading" data-component-id="typography-display" data-component-type="typography" data-component-variant="display" class="font-display text-display-lg-mobile lg:text-display-lg text-on-surface text-balance" data-design-text-token="display-lg">Walk into your next interview with confidence.</h1>
+
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" class="font-body text-body-lg text-on-surface-muted max-w-prose text-pretty" data-design-text-token="body-lg">Practice with a personalised AI interviewer, get useful feedback, and turn your experience into answers that stand out.</p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-gutter-md">
+            <!-- COMPONENT: button-with-icon -->
+            <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm bg-ink-surface text-on-ink-surface px-gutter-lg py-3 border border-ink-surface rounded-sm hover:bg-on-surface-muted hover:border-on-surface-muted focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+              <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" class="shrink-0">
+                <path fill="currentColor" d="M21.35 11.1h-9.17v2.73h6.51c-.33 3.81-3.5 5.44-6.5 5.44C8.36 19.27 5 16.25 5 12c0-4.1 3.2-7.27 7.2-7.27c3.09 0 4.9 1.97 4.9 1.97L19 4.72S16.56 2 12.1 2C6.42 2 2.03 6.8 2.03 12c0 5.05 4.13 10 10.22 10c5.35 0 9.25-3.67 9.25-9.09c0-1.15-.15-1.81-.15-1.81"></path>
+              </svg>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Continue with Google</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </button>
+
+            <span class="font-body text-body-md text-on-surface-muted tabular-nums" data-design-text-token="body-md">8 questions · ~10 min</span>
+          </div>
+
+          <p id="privacy" class="font-body text-body-md text-on-surface-muted border-t border-outline-variant pt-gutter-md" data-design-text-token="body-md">
+            Private by design. Sign in securely with Google — your interview workspace stays private to your browser session.
+          </p>
+        </div>
+
+        <!-- Right Column: Live Product Preview Frame -->
+        <div class="lg:col-span-7 bg-surface-container border border-outline-variant rounded-lg p-gutter-md lg:p-gutter-lg">
+          <div class="bg-surface border border-outline-variant rounded overflow-hidden flex flex-col">
+
+            <!-- Preview Session Header -->
+            <div class="px-gutter-lg py-gutter-md border-b border-outline-variant flex flex-wrap items-center justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="w-2 h-2 rounded-full bg-success shrink-0" aria-hidden="true"></span>
+                <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Senior Software Engineer</span>
+              </div>
+              <div class="flex items-center gap-gutter-md">
+                <span class="font-body text-body-md text-on-surface-muted tabular-nums" data-design-text-token="body-md">Question 3 of 8</span>
+                <span class="font-body text-body-md text-on-surface tabular-nums" data-design-text-token="body-md">04:12</span>
+              </div>
+            </div>
+
+            <!-- Thin Progress Track -->
+            <div class="w-full h-1 bg-surface-container-high">
+              <div class="h-1 bg-ink-surface w-2/5"></div>
+            </div>
+
+            <!-- Preview Interview Prompt & Format Switcher -->
+            <div class="p-gutter-lg flex flex-col gap-gutter-lg">
+              <div class="flex items-center justify-between gap-gutter-md">
+                <span class="font-mono text-mono-sm text-on-surface-muted" data-design-text-token="mono-sm">Technical &amp; Resume Depth</span>
+                <div role="group" aria-label="Preview format" class="inline-flex border border-outline-variant rounded-sm overflow-hidden">
+                  <button type="button" data-preview-mode="video" aria-pressed="true" class="px-gutter-md py-1 bg-ink-surface text-on-ink-surface font-mono text-mono-sm transition-colors duration-state-change ease-state-change cursor-pointer">
+                    <span data-design-text-token="mono-sm">Video</span>
+                  </button>
+                  <button type="button" data-preview-mode="text" aria-pressed="false" class="px-gutter-md py-1 bg-surface text-on-surface border-l border-outline-variant font-mono text-mono-sm hover:bg-surface-container transition-colors duration-state-change ease-state-change cursor-pointer">
+                    <span data-design-text-token="mono-sm">Text</span>
+                  </button>
+                </div>
+              </div>
+
+              <blockquote class="font-headline text-headline-md text-on-surface text-pretty" data-design-text-token="headline-md">
+                “Walk me through a production bottleneck you diagnosed recently. Which signals helped you isolate the root cause?”
+              </blockquote>
+
+              <!-- Dynamic Format Preview Panel -->
+              <div id="preview-video-panel" class="bg-surface-container border border-outline-variant rounded-sm p-gutter-md flex items-center justify-between gap-gutter-md">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-[20px] text-on-surface" aria-hidden="true">mic</span>
+                  <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Listening for your answer — aim for 1–2 minutes</span>
+                </div>
+                <span class="font-mono text-mono-sm text-on-surface-muted tabular-nums" data-design-text-token="mono-sm">Live audio</span>
+              </div>
+
+              <div id="preview-text-panel" hidden class="bg-surface-container border border-outline-variant rounded-sm p-gutter-md flex items-center justify-between gap-gutter-md">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-[20px] text-on-surface" aria-hidden="true">edit_note</span>
+                  <span class="font-body text-body-md text-on-surface-muted" data-design-text-token="body-md">Write your structured response at your own pace…</span>
+                </div>
+                <span class="font-mono text-mono-sm text-on-surface-muted" data-design-text-token="mono-sm">Text mode</span>
+              </div>
+            </div>
+
+            <!-- Preview Scorecard Summary Strip -->
+            <div class="bg-surface-container border-t border-outline-variant px-gutter-lg py-gutter-md grid grid-cols-3 gap-gutter-md">
+              <div class="flex flex-col">
+                <span class="font-mono text-mono-sm text-on-surface-muted" data-design-text-token="mono-sm">Structure</span>
+                <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Clear STAR arc</span>
+              </div>
+              <div class="flex flex-col">
+                <span class="font-mono text-mono-sm text-on-surface-muted" data-design-text-token="mono-sm">Depth</span>
+                <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Role-specific</span>
+              </div>
+              <div class="flex flex-col">
+                <span class="font-mono text-mono-sm text-on-surface-muted" data-design-text-token="mono-sm">Feedback</span>
+                <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Scored report</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </section>
+
+      <!-- Clean Hairline-Divided 3-Step Overview -->
+      <section id="how-it-works" aria-label="How Interview Studio helps" class="grid grid-cols-1 md:grid-cols-3 border-t border-outline-variant pt-gutter-xl gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-mono text-mono-sm text-on-surface-muted tabular-nums" data-design-text-token="mono-sm">01</span>
+          <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Built around you</h2>
+          <p class="font-body text-body-md text-on-surface-muted text-pretty" data-design-text-token="body-md">Questions tailored to your target role and resume experience.</p>
+        </div>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-mono text-mono-sm text-on-surface-muted tabular-nums" data-design-text-token="mono-sm">02</span>
+          <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Practice your way</h2>
+          <p class="font-body text-body-md text-on-surface-muted text-pretty" data-design-text-token="body-md">Choose a guided text interview or a live spoken video session.</p>
+        </div>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-mono text-mono-sm text-on-surface-muted tabular-nums" data-design-text-token="mono-sm">03</span>
+          <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Feedback that helps</h2>
+          <p class="font-body text-body-md text-on-surface-muted text-pretty" data-design-text-token="body-md">Get a clear scorecard with strengths and practical next steps.</p>
+        </div>
+      </section>
+
+    </main>
+
+  </div>
+
+  <script>
+    (function () {
+      var btns = document.querySelectorAll('[data-preview-mode]');
+      var videoPanel = document.getElementById('preview-video-panel');
+      var textPanel = document.getElementById('preview-text-panel');
+      btns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var mode = btn.getAttribute('data-preview-mode');
+          btns.forEach(function (other) {
+            var active = other === btn;
+            other.setAttribute('aria-pressed', String(active));
+            if (active) {
+              other.classList.add('bg-ink-surface', 'text-on-ink-surface');
+              other.classList.remove('bg-surface', 'text-on-surface', 'hover:bg-surface-container');
+            } else {
+              other.classList.remove('bg-ink-surface', 'text-on-ink-surface');
+              other.classList.add('bg-surface', 'text-on-surface', 'hover:bg-surface-container');
+            }
+          });
+          if (mode === 'video') {
+            videoPanel.hidden = false;
+            textPanel.hidden = true;
+          } else {
+            videoPanel.hidden = true;
+            textPanel.hidden = false;
+          }
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
